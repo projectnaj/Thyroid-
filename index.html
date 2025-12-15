@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أسئلة وأجوبة البحث - العلاقة بين أعراض خلل الغدة الدرقية وأعراض الاكتئاب</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            overflow-x: hidden;
+            width: 100%;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow-x: hidden;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.2em;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 15px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .qa-item {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-right: 5px solid #3498db;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .qa-item:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .question {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: start;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        
+        .question-number {
+            background: #3498db;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 5px;
+            margin-left: 10px;
+            font-size: 0.9em;
+            min-width: 35px;
+            text-align: center;
+        }
+        
+        .answer {
+            margin-right: 50px;
+            color: #555;
+            line-height: 1.9;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        
+        .answer-label {
+            font-weight: bold;
+            color: #27ae60;
+            margin-left: 5px;
+        }
+
+        .en-text {
+            display: block;
+            color: #2c3e50;
+            margin-bottom: 4px;
+        }
+
+        .ar-text {
+            display: block;
+            color: #555;
+        }
+        
+        ul {
+            margin: 10px 0;
+            padding-right: 30px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+            line-height: 1.8;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 500;
+        }
+        
+        /* Mobile Responsive Styles */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            
+            .container {
+                padding: 20px 15px;
+                border-radius: 10px;
+            }
+            
+            h1 {
+                font-size: 1.6em;
+                padding-bottom: 10px;
+                margin-bottom: 8px;
+            }
+            
+            .subtitle {
+                font-size: 0.95em;
+                margin-bottom: 20px;
+            }
+            
+            .qa-item {
+                padding: 15px;
+                margin-bottom: 20px;
+                border-right-width: 4px;
+            }
+            
+            .qa-item:hover {
+                transform: none;
+            }
+            
+            .question {
+                font-size: 1em;
+                flex-direction: column;
+                gap: 8px;
+            }
+            
+            .question-number {
+                align-self: flex-start;
+                margin-left: 0;
+                margin-bottom: 5px;
+                padding: 4px 10px;
+                font-size: 0.85em;
+            }
+            
+            .answer {
+                margin-right: 0;
+                font-size: 0.95em;
+                line-height: 1.7;
+            }
+            
+            .answer-label {
+                display: block;
+                margin-bottom: 8px;
+                font-size: 1em;
+            }
+            
+            .en-text {
+                font-size: 0.9em;
+                margin-bottom: 6px;
+            }
+            
+            .ar-text {
+                font-size: 0.95em;
+            }
+            
+            ul {
+                padding-right: 20px;
+                margin: 8px 0;
+            }
+            
+            li {
+                font-size: 0.9em;
+                margin-bottom: 6px;
+                line-height: 1.6;
+            }
+            
+            .highlight {
+                padding: 2px 4px;
+                font-size: 0.9em;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            body {
+                padding: 5px;
+            }
+            
+            .container {
+                padding: 15px 10px;
+            }
+            
+            h1 {
+                font-size: 1.4em;
+                padding-bottom: 8px;
+            }
+            
+            .subtitle {
+                font-size: 0.85em;
+            }
+            
+            .qa-item {
+                padding: 12px;
+                margin-bottom: 15px;
+            }
+            
+            .question {
+                font-size: 0.95em;
+            }
+            
+            .question-number {
+                padding: 3px 8px;
+                font-size: 0.8em;
+            }
+            
+            .answer {
+                font-size: 0.9em;
+            }
+            
+            .en-text {
+                font-size: 0.85em;
+            }
+            
+            .ar-text {
+                font-size: 0.9em;
+            }
+            
+            ul {
+                padding-right: 15px;
+            }
+            
+            li {
+                font-size: 0.85em;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .qa-item:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>أسئلة وأجوبة البحث</h1>
+        <p class="subtitle">العلاقة بين أعراض خلل الغدة الدرقية وأعراض الاكتئاب لدى البالغين</p>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">1</span>
+                <span>
+                    <span class="en-text">Q1: What is the Research Title?</span>
+                    <span class="ar-text">س1: ما هو عنوان البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The Relationship Between Symptoms of Thyroid Dysfunction and Depressive Symptoms among Adults.</span>
+                <span class="ar-text">العلاقة بين أعراض خلل الغدة الدرقية وأعراض الاكتئاب لدى البالغين.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">2</span>
+                <span>
+                    <span class="en-text">Q2: What is the aim of the research?</span>
+                    <span class="ar-text">س2: ما هو هدف البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">To examine the relationship between symptoms of thyroid dysfunction and depressive symptoms among adults.</span>
+                <span class="ar-text">فحص العلاقة بين أعراض خلل الغدة الدرقية وأعراض الاكتئاب لدى البالغين.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">3</span>
+                <span>
+                    <span class="en-text">Q3: How many study samples (participants) were included?</span>
+                    <span class="ar-text">س3: كم عدد عينة الدراسة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A total of 126 adult participants.</span>
+                <span class="ar-text">تم تضمين 126 مشاركاً بالغاً في الدراسة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">4</span>
+                <span>
+                    <span class="en-text">Q4: What is the tool used in the research?</span>
+                    <span class="ar-text">س4: ما هي الأداة المستخدمة في البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A self-administered questionnaire composed of three sections:</span>
+                <span class="ar-text">استبيان ذاتي يتكون من ثلاثة أقسام:</span>
+                <ul>
+                    <li><span class="en-text">Section 1: Demographic and clinical information.</span><span class="ar-text">القسم الأول: المعلومات الديموغرافية والسريرية.</span></li>
+                    <li><span class="en-text">Section 2: Zulewski’s Clinical Score for Hypothyroidism (12 binary items assessing symptoms and signs).</span><span class="ar-text">القسم الثاني: مقياس Zulewski السريري لقصور الغدة الدرقية (12 بنداً لتقييم الأعراض والعلامات).</span></li>
+                    <li><span class="en-text">Section 3: Beck Depression Inventory-II (BDI-II), a 21-item scale to assess depressive symptoms.</span><span class="ar-text">القسم الثالث: مقياس بيك للاكتئاب - الإصدار الثاني (BDI-II)، وهو مقياس مكون من 21 بنداً لتقييم أعراض الاكتئاب.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">5</span>
+                <span>
+                    <span class="en-text">Q5: What is the type of research design?</span>
+                    <span class="ar-text">س5: ما هو نوع التصميم أو البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A correlational cross-sectional design.</span>
+                <span class="ar-text">تصميم ارتباطي مقطعي.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">6</span>
+                <span>
+                    <span class="en-text">Q6: Is the research experimental or non-experimental?</span>
+                    <span class="ar-text">س6: هل البحث تجريبي أم غير تجريبي؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">It is a non-experimental study.</span>
+                <span class="ar-text">هو بحث غير تجريبي.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">7</span>
+                <span>
+                    <span class="en-text">Q7: Who are the sample in your research?</span>
+                    <span class="ar-text">س7: من هم عينة البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Adult patients attending the endocrinology and general internal medicine outpatient clinics at Prince Sultan Military Medical City (PSMMC) and King Saud Medical City (KSMC) in Riyadh, Saudi Arabia.</span>
+                <span class="ar-text">المرضى البالغون الذين يراجعون عيادات الغدد الصماء والطب الباطني في مستشفى الأمير سلطان العسكري الطبي (PSMMC) ومستشفى الملك سعود الطبي (KSMC) في الرياض، المملكة العربية السعودية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">8</span>
+                <span>
+                    <span class="en-text">Q8: What is the sampling type?</span>
+                    <span class="ar-text">س8: ما هو نوع المعاينة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Convenience sampling.</span>
+                <span class="ar-text">المعاينة الملائمة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">9</span>
+                <span>
+                    <span class="en-text">Q9: What is the conclusion of the study?</span>
+                    <span class="ar-text">س9: ما هي الاستنتاجات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The study revealed that most adult participants reported generally low levels of both thyroid-related symptoms and depressive symptoms. However, there was a statistically significant, moderate positive association between the severity of thyroid dysfunction symptoms and the severity of depressive symptoms. Marital status and employment status were significantly associated with depression severity, with divorced and unemployed participants showing higher levels of depression, whereas demographic and clinical variables such as age, gender, education level, and prior thyroid diagnosis were not significantly associated with thyroid symptom severity.</span>
+                <span class="ar-text">أظهرت الدراسة أن معظم البالغين أبلغوا عن مستويات منخفضة بشكل عام من أعراض الغدة الدرقية وأعراض الاكتئاب. ومع ذلك، تم العثور على علاقة إيجابية ذات دلالة إحصائية ومعتدلة بين شدة أعراض خلل الغدة الدرقية وشدة أعراض الاكتئاب. كما أظهرت النتائج أن الحالة الاجتماعية (الحالة الزوجية) والحالة الوظيفية كانتا مرتبطتين بشكل كبير بشدة الاكتئاب، حيث أظهر المطلقون والعاطلون عن العمل مستويات أعلى من الاكتئاب، في حين لم تظهر المتغيرات الديموغرافية والسريرية مثل العمر والجنس ومستوى التعليم والتشخيص السابق للغدة الدرقية ارتباطاً إحصائياً معنوياً مع شدة أعراض الغدة الدرقية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">10</span>
+                <span>
+                    <span class="en-text">Q10: What are the recommendations?</span>
+                    <span class="ar-text">س10: ما هي التوصيات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <ul>
+                    <li><span class="en-text">Integrate routine screening for thyroid-related symptoms and depressive symptoms in endocrinology and internal medicine outpatient clinics using brief, validated tools.</span><span class="ar-text">دمج الفحص الروتيني لأعراض الغدة الدرقية وأعراض الاكتئاب في عيادات الغدد الصماء والطب الباطني باستخدام أدوات مختصرة ومعتمدة.</span></li>
+                    <li><span class="en-text">Strengthen collaboration between endocrine, internal medicine, and mental health services to identify patients with co-occurring thyroid and depressive symptoms early and refer them for timely psychological or psychiatric support.</span><span class="ar-text">تعزيز التعاون بين خدمات الغدد الصماء والطب الباطني والصحة النفسية لتحديد المرضى الذين يعانون من أعراض الغدة الدرقية والاكتئاب المشتركة في وقت مبكر وإحالتهم للدعم النفسي أو النفسي في الوقت المناسب.</span></li>
+                    <li><span class="en-text">Provide structured patient education explaining the overlap between thyroid dysfunction and mood changes, emphasizing the importance of follow-up, and encouraging patients to report both physical and emotional symptoms.</span><span class="ar-text">توفير تثقيف منظم للمرضى يشرح التداخل المحتمل بين خلل الغدة الدرقية والتغيرات المزاجية، ويؤكد على أهمية المتابعة الطبية، ويشجع المرضى على الإبلاغ عن كل من الأعراض الجسدية والعاطفية.</span></li>
+                    <li><span class="en-text">Offer targeted psychosocial support for socially vulnerable patients, especially those who are divorced, unemployed, or experiencing major life stressors.</span><span class="ar-text">تقديم الدعم النفسي والاجتماعي المستهدف للمرضى في المواقف الاجتماعية الضعيفة، خاصة المطلقين والعاطلين عن العمل أو الذين يواجهون ضغوطات حياتية كبيرة.</span></li>
+                    <li><span class="en-text">Enhance training for nurses and physicians to recognize mild and moderate depressive presentations in endocrine patients and to initiate basic counseling, psychoeducation, and appropriate referral pathways.</span><span class="ar-text">تعزيز التدريب للممرضات والأطباء في التعرف على مظاهر الاكتئاب الخفيفة والمعتدلة لدى المرضى الذين يعانون من شكاوى الغدد الصماء، وفي بدء الاستشارة الأساسية والتثقيف النفسي ومسارات الإحالة المناسبة.</span></li>
+                    <li><span class="en-text">Develop and implement clinical protocols that link thyroid assessment (laboratory and clinical evaluation) with standardized mental health screening to address both somatic and psychological needs.</span><span class="ar-text">تطوير وتنفيذ بروتوكولات سريرية تربط تقييم الغدة الدرقية (بما في ذلك التقييم المخبري والسريري) مع فحص الصحة النفسية المعياري، مما يضمن أن خطط الإدارة تعالج كل من الاحتياجات الجسدية والنفسية.</span></li>
+                    <li><span class="en-text">Encourage future longitudinal research to track changes in thyroid function, symptom burden, and depressive symptoms over time and to evaluate the impact of integrated medical–psychological interventions on patient outcomes.</span><span class="ar-text">تشجيع البحوث المستقبلية باستخدام التصاميم الطولية لتتبع التغيرات في وظيفة الغدة الدرقية وعبء الأعراض وأعراض الاكتئاب بمرور الوقت، وتقييم تأثير التدخلات الطبية-النفسية المتكاملة على نتائج المرضى في بيئات سريرية مماثلة.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">11</span>
+                <span>
+                    <span class="en-text">Q11: What are the methods used in the study?</span>
+                    <span class="ar-text">س11: ما هي الطرق المستخدمة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <ul>
+                    <li><span class="en-text">Obtaining ethical approval from the Institutional Review Boards (IRBs) of PSMMC and KSMC.</span><span class="ar-text">الحصول على الموافقة الأخلاقية من لجان المراجعة المؤسسية (IRBs) في PSMMC وKSMC.</span></li>
+                    <li><span class="en-text">Securing informed consent from all participants after explaining the study objectives, significance, and procedures.</span><span class="ar-text">الحصول على الموافقة المستنيرة من جميع المشاركين بعد شرح أهداف الدراسة وأهميتها وإجراءاتها.</span></li>
+                    <li><span class="en-text">Translating the standardized tools into Arabic using a forward–backward translation process to ensure linguistic accuracy and cultural appropriateness.</span><span class="ar-text">ترجمة الأدوات المعيارية إلى العربية باستخدام عملية الترجمة الأمامية-الخلفية لضمان الدقة اللغوية والملاءمة الثقافية.</span></li>
+                    <li><span class="en-text">Conducting a pilot study with 10 adults from the selected clinics to test the clarity, readability, and relevance of the questionnaire items.</span><span class="ar-text">إجراء دراسة تجريبية مع عينة صغيرة من 10 بالغين من العيادات المختارة لتقييم الوضوح والقابلية للقراءة وملاءمة عناصر الاستبيان.</span></li>
+                    <li><span class="en-text">Collecting data using a structured, self-administered questionnaire during outpatient clinic visits.</span><span class="ar-text">جمع البيانات من خلال استبيان منظم ذاتي الإدارة خلال زيارات العيادات الخارجية.</span></li>
+                    <li><span class="en-text">Analyzing data using descriptive and inferential statistics with SPSS software (version 26).</span><span class="ar-text">تحليل البيانات باستخدام الإحصائيات الوصفية والاستدلالية باستخدام برنامج SPSS (الإصدار 26).</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">12</span>
+                <span>
+                    <span class="en-text">Q12: What is the research problem?</span>
+                    <span class="ar-text">س12: ما هي مشكلة البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Although thyroid disorders and depression frequently co-occur and share overlapping symptoms, there is a lack of studies that specifically examine the relationship between symptoms of thyroid dysfunction and depressive symptoms, particularly in Saudi Arabia. Most existing research has focused on how thyroid dysfunction affects depression, while comprehensive data on the reverse relationship are limited. This study aims to address this gap by investigating the relationship between symptoms of thyroid dysfunction and depressive symptoms among adults.</span>
+                <span class="ar-text">على الرغم من التداخل المعروف بين اضطرابات الغدة الدرقية والاكتئاب، إلا أن هناك نقصاً في الدراسات التي تفحص على وجه التحديد العلاقة بين أعراض خلل الغدة الدرقية وأعراض الاكتئاب، خاصة في المملكة العربية السعودية. معظم الأبحاث الموجودة ركزت على تأثير خلل الغدة الدرقية على الاكتئاب، بينما تبقى البيانات الشاملة حول العلاقة العكسية محدودة. تهدف هذه الدراسة إلى معالجة هذه الفجوة من خلال التحقيق في العلاقة بين أعراض خلل الغدة الدرقية وأعراض الاكتئاب لدى البالغين.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">13</span>
+                <span>
+                    <span class="en-text">Q13: What is the methodology of the research?</span>
+                    <span class="ar-text">س13: ما هي منهجية البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A correlational cross-sectional methodology was used. A total of 126 adult patients from PSMMC and KSMC outpatient clinics were recruited using convenience sampling. Participants completed a self-administered questionnaire that included demographic and clinical information, Zulewski’s Clinical Score for Hypothyroidism, and the Beck Depression Inventory-II (BDI-II). Data were analyzed using descriptive statistics (frequencies, percentages, means, standard deviations), the Chi-square test to examine associations between categorical variables, and Pearson’s correlation coefficient to assess the relationship between total thyroid symptom scores and total depressive symptom scores, using SPSS software (version 26).</span>
+                <span class="ar-text">تم استخدام منهجية ارتباطية مقطعية. تم تجنيد 126 مريضاً بالغاً من عيادات PSMMC وKSMC باستخدام المعاينة الملائمة. أكمل المشاركون استبياناً ذاتياً يتضمن المعلومات الديموغرافية والسريرية، ومقياس Zulewski السريري لقصور الغدة الدرقية، ومقياس بيك للاكتئاب-II. ثم تم تحليل البيانات باستخدام الإحصائيات الوصفية (التكرارات، النسب المئوية، المتوسطات، والانحرافات المعيارية)، واختبار كاي تربيع لفحص الارتباطات بين المتغيرات الفئوية، ومعامل ارتباط بيرسون لتقييم العلاقة بين إجمالي درجات أعراض الغدة الدرقية وإجمالي درجات أعراض الاكتئاب، وذلك باستخدام برنامج SPSS (الإصدار 26).</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">14</span>
+                <span>
+                    <span class="en-text">Q14: Why did you select this title?</span>
+                    <span class="ar-text">س14: لماذا اخترت هذا العنوان؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">This title was selected because thyroid dysfunction and depression are both common conditions that often coexist and share overlapping symptoms, which can complicate diagnosis and management. In Saudi Arabia, recent studies have reported a very high prevalence of thyroid disorders (about 31.3% of Saudi adults). Understanding the relationship between physical symptoms of thyroid illness and the severity of depressive symptoms is crucial for integrated patient care. The title reflects a clinically important and underexplored topic that can help improve screening and management strategies for patients with coexisting endocrine and psychiatric conditions.</span>
+                <span class="ar-text">تم اختيار هذا العنوان لأن اضطرابات الغدة الدرقية والاكتئاب كلاهما شائعان وغالباً ما يحدثان معاً، مع أعراض متداخلة يمكن أن تعقد التشخيص والإدارة. في المملكة العربية السعودية، أبلغت الدراسات الحديثة عن انتشار عالٍ جداً لاضطرابات الغدة الدرقية (حوالي 31.3% من البالغين السعوديين). فهم العلاقة بين الأعراض الجسدية لمرض الغدة الدرقية وشدة أعراض الاكتئاب أمر بالغ الأهمية للرعاية المتكاملة للمرضى. هذا العنوان يعكس موضوعاً مهماً سريرياً وغير مستكشف بشكل كافٍ يمكن أن يساعد في تحسين استراتيجيات الفحص والإدارة للمرضى الذين يعانون من حالات الغدد الصماء والاضطرابات النفسية المشتركة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">15</span>
+                <span>
+                    <span class="en-text">Q15: What are the research questions and how many are there?</span>
+                    <span class="ar-text">س15: ما هي أسئلة البحث وكم عددها؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">There are 4 research questions:</span>
+                <span class="ar-text">هناك 4 أسئلة بحث:</span>
+                <ul>
+                    <li><span class="en-text">What are the levels of symptoms of thyroid dysfunction among adults?</span><span class="ar-text">ما هي مستويات أعراض خلل الغدة الدرقية لدى البالغين؟</span></li>
+                    <li><span class="en-text">What are the levels of depressive symptoms among adults?</span><span class="ar-text">ما هي مستويات أعراض الاكتئاب لدى البالغين؟</span></li>
+                    <li><span class="en-text">Is there a significant association between symptoms of thyroid dysfunction and depressive symptoms among adults?</span><span class="ar-text">هل هناك ارتباط ذو دلالة إحصائية بين أعراض خلل الغدة الدرقية وأعراض الاكتئاب لدى البالغين؟</span></li>
+                    <li><span class="en-text">Are there statistically significant differences in the levels of symptoms of thyroid dysfunction and depressive symptoms by demographic and clinical characteristics among adults?</span><span class="ar-text">هل هناك فروق ذات دلالة إحصائية في مستويات أعراض خلل الغدة الدرقية وأعراض الاكتئاب حسب الخصائص الديموغرافية والسريرية لدى البالغين؟</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">16</span>
+                <span>
+                    <span class="en-text">Q16: What did you use to organize the references?</span>
+                    <span class="ar-text">س16: ماذا استخدمت لتنظيم المراجع؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">EndNote reference management software.</span>
+                <span class="ar-text">برنامج EndNote لإدارة وتنظيم المراجع.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">17</span>
+                <span>
+                    <span class="en-text">Q17: What did you use to analyze the data?</span>
+                    <span class="ar-text">س17: ماذا استخدمت لتحليل البيانات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">SPSS software (version 26) was used to perform the following analyses:</span>
+                <span class="ar-text">تم استخدام برنامج SPSS (الإصدار 26) لإجراء التحليلات التالية:</span>
+                <ul>
+                    <li><span class="highlight en-text">Descriptive statistics:</span><span class="en-text"> frequencies, percentages, means, and standard deviations to summarize participants’ sociodemographic characteristics, thyroid-related symptom scores (Zulewski’s Clinical Score), and depressive symptom scores (BDI-II).</span><span class="ar-text">الإحصائيات الوصفية: التكرارات، النسب المئوية، المتوسطات، والانحرافات المعيارية لتلخيص الخصائص الديموغرافية للمشاركين، ودرجات أعراض الغدة الدرقية (مقياس Zulewski السريري)، ودرجات أعراض الاكتئاب (مقياس بيك للاكتئاب-II).</span></li>
+                    <li><span class="highlight en-text">Chi-square test:</span><span class="en-text"> to examine associations between categorical variables, particularly between thyroid symptom severity levels, depressive symptom severity levels, and sociodemographic characteristics.</span><span class="ar-text">اختبار كاي تربيع (Chi-square test): لفحص الارتباطات بين المتغيرات الفئوية، خاصة بين مستويات شدة أعراض الغدة الدرقية، ومستويات شدة أعراض الاكتئاب، والخصائص الديموغرافية.</span></li>
+                    <li><span class="highlight en-text">Pearson’s correlation coefficient:</span><span class="en-text"> to assess the relationship between total thyroid symptom scores and total depressive symptom scores.</span><span class="ar-text">معامل ارتباط بيرسون (Pearson's correlation coefficient): لتقييم العلاقة بين إجمالي درجات أعراض الغدة الدرقية وإجمالي درجات أعراض الاكتئاب.</span></li>
+                </ul>
+                <span class="en-text">A p-value of less than 0.05 was considered statistically significant.</span>
+                <span class="ar-text">تم اعتبار قيمة p أقل من 0.05 ذات دلالة إحصائية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">18</span>
+                <span>
+                    <span class="en-text">Q18: What did you benefit from the study results?</span>
+                    <span class="ar-text">س18: ماذا استفدت من نتائج الدراسة؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The results highlighted a statistically significant relationship between thyroid-related symptoms and depressive symptoms, emphasizing the need for routine depression screening in patients presenting with thyroid complaints. They also underscored the importance of social and occupational factors (marital status and employment status) in determining depression severity. These findings can be used to support integrating mental health screening into thyroid care, strengthening collaboration between endocrine and mental health services, and developing integrated clinical protocols that address both physical and psychological needs.</span>
+                <span class="ar-text">أبرزت النتائج وجود علاقة ذات دلالة إحصائية بين أعراض الغدة الدرقية وأعراض الاكتئاب، مما يؤكد الحاجة إلى الفحص الروتيني للاكتئاب لدى المرضى الذين يعانون من أعراض الغدة الدرقية. كما أبرزت النتائج أهمية العوامل الاجتماعية والوظيفية (الحالة الزوجية والحالة الوظيفية) في تحديد شدة الاكتئاب. يمكن استخدام هذه النتائج لتبرير دمج الفحص النفسي في رعاية مرضى الغدة الدرقية، وتعزيز التعاون بين خدمات الغدد الصماء والصحة النفسية، وتطوير بروتوكولات سريرية متكاملة تعالج كل من الاحتياجات الجسدية والنفسية للمرضى.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">19</span>
+                <span>
+                    <span class="en-text">Q19: What is the meaning of reliability in research, and how was it ensured in your study?</span>
+                    <span class="ar-text">س19: ما معنى الموثوقية في البحث، وكيف تم ضمانها في دراستك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Reliability refers to the consistency and stability of a measurement tool over time and across different respondents. In this study, reliability was supported by using standardized, widely used instruments (Zulewski’s Clinical Score and the BDI-II), applying a structured translation process, and conducting a pilot study to ensure that items were clear and consistently understood by participants.</span>
+                <span class="ar-text">الموثوقية تشير إلى الاتساق والاستقرار لأداة القياس بمرور الوقت وعبر المستجيبين المختلفين. في هذه الدراسة، تم دعم الموثوقية من خلال استخدام أدوات معيارية مستخدمة على نطاق واسع (مقياس Zulewski السريري ومقياس BDI-II)، وتطبيق عملية ترجمة منظمة، وإجراء دراسة تجريبية لضمان أن العناصر كانت واضحة ومفهومة بشكل متسق من قبل المشاركين.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">20</span>
+                <span>
+                    <span class="en-text">Q20: What is the meaning of validity, and how was it addressed in your research?</span>
+                    <span class="ar-text">س20: ما معنى الصدق، وكيف تم التعامل معه في بحثك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Validity is the extent to which a tool measures what it is intended to measure. In this study, validity was addressed by using established, validated scales (Zulewski’s Clinical Score for hypothyroidism and the BDI-II for depression), by basing the demographic/clinical section on the literature, and by using forward–backward translation and a pilot study to support content and face validity in the Arabic context.</span>
+                <span class="ar-text">الصدق هو مدى قياس الأداة لما تهدف إلى قياسه. في هذه الدراسة، تم التعامل مع الصدق من خلال استخدام مقاييس معتمدة ومثبتة (مقياس Zulewski السريري لقصور الغدة الدرقية ومقياس BDI-II للاكتئاب)، وبناء قسم المعلومات الديموغرافية/السريرية على أساس الأدبيات، واستخدام الترجمة الأمامية-الخلفية والدراسة التجريبية لدعم صدق المحتوى والوجه في السياق العربي.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">21</span>
+                <span>
+                    <span class="en-text">Q21: What is a pilot test, and why was it conducted in your study?</span>
+                    <span class="ar-text">س21: ما هي الدراسة التجريبية، ولماذا تم إجراؤها في دراستك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A pilot test is a small-scale preliminary study used to check the feasibility, clarity, and practicality of the research instruments and procedures. In this study, it was conducted with 10 adults to evaluate the clarity, readability, and cultural appropriateness of the questionnaire and to make necessary modifications before full data collection.</span>
+                <span class="ar-text">الدراسة التجريبية هي دراسة أولية صغيرة النطاق تُستخدم للتحقق من جدوى ووضوح وعملية أدوات البحث والإجراءات. في هذه الدراسة، تم إجراؤها مع 10 بالغين لتقييم الوضوح والقابلية للقراءة والملاءمة الثقافية للاستبيان وإجراء التعديلات اللازمة قبل جمع البيانات الكاملة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">22</span>
+                <span>
+                    <span class="en-text">Q22: When is a pilot test usually conducted during the research process?</span>
+                    <span class="ar-text">س22: متى عادة ما يتم إجراء الدراسة التجريبية أثناء عملية البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">A pilot test is usually conducted after developing and translating the research instruments but before the main data collection phase and recruitment of the full study sample.</span>
+                <span class="ar-text">عادة ما يتم إجراء الدراسة التجريبية بعد تطوير وترجمة أدوات البحث ولكن قبل مرحلة جمع البيانات الرئيسية وتجنيد عينة الدراسة الكاملة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">23</span>
+                <span>
+                    <span class="en-text">Q23: What are the main steps of the research process in your study?</span>
+                    <span class="ar-text">س23: ما هي الخطوات الرئيسية لعملية البحث في دراستك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <ul>
+                    <li><span class="en-text">Identifying the research problem and aim related to thyroid dysfunction symptoms and depressive symptoms.</span><span class="ar-text">تحديد مشكلة البحث والهدف المتعلق بأعراض خلل الغدة الدرقية وأعراض الاكتئاب.</span></li>
+                    <li><span class="en-text">Conducting a literature review to build the theoretical background and identify gaps.</span><span class="ar-text">إجراء مراجعة الأدبيات لبناء الخلفية النظرية وتحديد الفجوات.</span></li>
+                    <li><span class="en-text">Formulating the research questions and choosing a correlational cross-sectional design.</span><span class="ar-text">صياغة أسئلة البحث واختيار تصميم ارتباطي مقطعي.</span></li>
+                    <li><span class="en-text">Obtaining ethical approval and permissions from the concerned hospitals.</span><span class="ar-text">الحصول على الموافقة الأخلاقية والأذونات من المستشفيات المعنية.</span></li>
+                    <li><span class="en-text">Developing, translating, and piloting the self-administered questionnaire.</span><span class="ar-text">تطوير وترجمة واختبار الاستبيان الذاتي.</span></li>
+                    <li><span class="en-text">Recruiting 126 adult participants using convenience sampling and collecting data in outpatient clinics.</span><span class="ar-text">تجنيد 126 مشاركاً بالغاً بالمعاينة الملائمة وجمع البيانات في العيادات الخارجية.</span></li>
+                    <li><span class="en-text">Analyzing the data using SPSS with descriptive statistics and inferential tests (Chi-square test and Pearson’s correlation).</span><span class="ar-text">تحليل البيانات باستخدام SPSS مع الإحصائيات الوصفية والاختبارات الاستدلالية (اختبار كاي تربيع ومعامل ارتباط بيرسون).</span></li>
+                    <li><span class="en-text">Interpreting the findings, drawing conclusions, and formulating recommendations.</span><span class="ar-text">تفسير النتائج واستخلاص الاستنتاجات وصياغة التوصيات.</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">24</span>
+                <span>
+                    <span class="en-text">Q24: How did you conduct the literature review for your research?</span>
+                    <span class="ar-text">س24: كيف قمت بإجراء مراجعة الأدبيات لبحثك؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The literature review was conducted through a structured search of peer-reviewed journals, academic databases, and authoritative textbooks. Relevant studies were selected based on their relevance to thyroid dysfunction, depressive symptoms, and adult populations. The literature was critically reviewed, summarized, and synthesized to identify gaps and support the study rationale.</span>
+                <span class="ar-text">تم إجراء مراجعة الأدبيات من خلال بحث منظم في المجلات المحكمة وقواعد البيانات الأكاديمية والكتب المدرسية الموثوقة. تم اختيار الدراسات ذات الصلة بناءً على ارتباطها بخلل الغدة الدرقية وأعراض الاكتئاب والسكان البالغين. تم مراجعة الأدبيات بشكل نقدي وتلخيصها ودمجها لتحديد الفجوات ودعم مبرر الدراسة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">25</span>
+                <span>
+                    <span class="en-text">Q25: What sources did you use for the literature review?</span>
+                    <span class="ar-text">س25: ما هي المصادر التي استخدمتها لمراجعة الأدبيات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Peer-reviewed journal articles, academic databases (such as PubMed and other scholarly databases), recent systematic reviews and meta-analyses, clinical practice guidelines, and authoritative medical and nursing textbooks related to thyroid disorders and depression.</span>
+                <span class="ar-text">مقالات المجلات المحكمة، وقواعد البيانات الأكاديمية (مثل PubMed وقواعد البيانات العلمية الأخرى)، والمراجعات المنهجية والتحليلات التلوية الحديثة، والمبادئ التوجيهية السريرية، والكتب المدرسية الطبية والتمريضية الموثوقة المتعلقة باضطرابات الغدة الدرقية والاكتئاب.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">26</span>
+                <span>
+                    <span class="en-text">Q26: How did you avoid plagiarism while writing the literature review?</span>
+                    <span class="ar-text">س26: كيف تجنبت الانتحال أثناء كتابة مراجعة الأدبيات؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Plagiarism was avoided by paraphrasing information using original wording, properly citing all sources in the text, and organizing references using EndNote software. Similarity-checking tools were also used to ensure originality and to verify that the work did not inappropriately duplicate existing publications.</span>
+                <span class="ar-text">تم تجنب الانتحال من خلال إعادة صياغة المعلومات باستخدام صياغة أصلية، والاستشهاد بشكل صحيح بجميع المصادر في النص، وتنظيم المراجع باستخدام برنامج EndNote. كما تم استخدام أدوات فحص التشابه لضمان الأصالة والتحقق من أن العمل لا يكرر بشكل غير لائق المنشورات الموجودة.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">27</span>
+                <span>
+                    <span class="en-text">Q27: How can researchers protect their work if they plan to publish their study?</span>
+                    <span class="ar-text">س27: كيف يمكن للباحثين حماية عملهم إذا كانوا يخططون لنشر دراستهم؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Researchers can protect their work by publishing in peer-reviewed journals, ensuring proper citation and authorship, registering their research where applicable, and retaining documentation of ethical approval, raw data, and analysis procedures. Using plagiarism-detection tools and selecting reputable journals also helps safeguard intellectual property and scientific credibility.</span>
+                <span class="ar-text">يمكن للباحثين حماية عملهم من خلال النشر في المجلات المحكمة، وضمان الاستشهاد الدقيق والمؤلفية، وتسجيل بحثهم عند الاقتضاء، والاحتفاظ بوثائق الموافقة الأخلاقية والبيانات الأولية وإجراءات التحليل. كما يساعد استخدام أدوات اكتشاف الانتحال واختيار المجلات ذات السمعة الطيبة في حماية الملكية الفكرية والمصداقية العلمية.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">28</span>
+                <span>
+                    <span class="en-text">Q28: What type of literature review did your study mainly rely on?</span>
+                    <span class="ar-text">س28: ما نوع مراجعة الأدبيات التي اعتمدت عليها دراستك بشكل رئيسي؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The study mainly relied on a narrative literature review to summarize, interpret, and discuss previous studies related to thyroid dysfunction, depressive symptoms, and their relationship in adult populations.</span>
+                <span class="ar-text">اعتمدت الدراسة بشكل رئيسي على مراجعة أدبيات سردية (Narrative Literature Review) لتلخيص وتفسير ومناقشة الدراسات السابقة المتعلقة بخلل الغدة الدرقية وأعراض الاكتئاب وعلاقتهما في السكان البالغين.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">29</span>
+                <span>
+                    <span class="en-text">Q29: Why is literature review important in research?</span>
+                    <span class="ar-text">س29: لماذا مراجعة الأدبيات مهمة في البحث؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">The literature review is important because it provides background knowledge, identifies research gaps, supports the study rationale, and guides the choice of appropriate tools and methodologies. It also ensures that the research is grounded in existing scientific evidence and avoids unnecessary duplication of previous work.</span>
+                <span class="ar-text">مراجعة الأدبيات مهمة لأنها توفر المعرفة الأساسية، وتحدد فجوات البحث، وتدعم مبرر الدراسة، وتوجه اختيار الأدوات والمنهجيات المناسبة. كما تضمن أن البحث قائم على الأدلة العلمية الموجودة وتجنب التكرار غير الضروري للعمل السابق.</span>
+            </div>
+        </div>
+
+        <div class="qa-item">
+            <div class="question">
+                <span class="question-number">30</span>
+                <span>
+                    <span class="en-text">Q30: Why is using standardized tools important in non-experimental studies?</span>
+                    <span class="ar-text">س30: لماذا استخدام الأدوات المعيارية مهم في الدراسات غير التجريبية؟</span>
+                </span>
+            </div>
+            <div class="answer">
+                <span class="answer-label">Answer / الإجابة:</span>
+                <span class="en-text">Using standardized tools in non-experimental studies is important because they have established reliability and validity, allow accurate and consistent measurement, enable comparison with other studies, reduce measurement bias, and provide recognized cut-off scores that help interpret symptom levels and classify participants.</span>
+                <span class="ar-text">استخدام الأدوات المعيارية في الدراسات غير التجريبية مهم لأنها تتمتع بموثوقية وصدق مثبتين، وتسمح بالقياس الدقيق والمتسق، وتمكن من المقارنة مع الدراسات الأخرى، وتقلل من التحيز في القياس، وتوفر نقاط قطع معترف بها تساعد في تفسير مستويات الأعراض وتصنيف المشاركين.</span>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
